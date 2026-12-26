@@ -10,15 +10,15 @@ Instead of tracking bills in spreadsheets or manually figuring out who owes whom
 
 ### Demo
 
-[Watch Demo Video](./demo/demo.mp4)
+[Watch Demo Video](https://drive.google.com/file/d/1sWperu7XlKiOKiUpiVGCV_K6CqP-qeUW/view?usp=sharing)
 
 ### Screenshots
 
-![Dashboard](./demo/screenshot-1.png)
+![Dashboard](./screenshots/image1.png)
 
-![Group Details & Expenses](./demo/screenshot-2.png)
+![Group Details & Expenses](./screenshots/image2.png)
 
-![Smart Settlements & Invites](./demo/screenshot-3.png)
+![Smart Settlements & Invites](./screenshots/image3.png)
 
 ---
 
